@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Scrollable Story</title>
+<link href='https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap' rel='stylesheet'>
+<style>
+    body {
+        margin: 0;
+        padding: 20px;
+        font-family: 'MedievalSharp', cursive;
+        color: #f5f5f5;
+        background: url('29243fce-d9f6-42a1-a214-93f9e62d3b9e-2.png') no-repeat center center fixed;
+        background-size: cover;
+        filter: brightness(1.6);
+        font-size: 1.2em;
+        line-height: 1.6em;
+    }
+    .eyes {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle at 45% 40%, rgba(255,0,0,1) 0%, rgba(255,0,0,0.4) 1%, rgba(255,0,0,0) 2%),
+                    radial-gradient(circle at 55% 40%, rgba(255,0,0,1) 0%, rgba(255,0,0,0.4) 1%, rgba(255,0,0,0) 2%);
+        opacity: 0;
+        z-index: 2; /* Eyes behind vampire */
+        pointer-events: none;
+        transition: opacity 0.2s linear;
+    }
+    .vampire {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: url('29243fce-d9f6-42a1-a214-93f9e62d3b9e-3.png') no-repeat center center;
+        background-size: contain;
+        opacity: 0;
+        filter: brightness(1.3);
+        z-index: 3;
+        pointer-events: none;
+        transition: opacity 0.2s linear;
+    }
+    .content {
+        position: relative;
+        z-index: 4; /* Text on top */
+        max-width: 600px;
+        margin: auto;
+        text-shadow: 1px 1px 3px #000;
+    }
+</style>
+</head>
+<body>
+<div class='eyes' id='eyes'></div>
+<div class='vampire' id='vampire'></div>
+<div class='content'>
+<pre style='white-space: pre-wrap;'>They say the City of the Damned never sleeps, and you, you toss leftover scraps to wake me and buy my voice... Well I tell you, the city breathes.
+
+Every cracked or blood-soaked stone inhales the dust of the dead and sighs out whispers to the living to remember. I have lain among them, and I have heard it.
+
+The man tossed his head as he laughed, and tossed another morsel. “You heard about that big fight, Bum?”
+
+“You hunger for story of the battle..? You should not. But I will tell you some... enough of that terrible night, when twisted flesh fought shadow and neither found peace, where the greenskins crawled out of the dark all teeth and madness. And he—he came after.”
+
+The man scoffed, shaking his head as if to clear away a fog of nonsense. “Not another word,” he said at the ridiculous rumour, voice rough like gravel over bone. He reached into his pouch and dropped a few more coppers onto the stone beside me. “Enough tales for one night, give it to me real.”
+
+I shook my head, clutching my rumbling stomach through my ragged cloak. “I... I’ve told nothing yet. I remember, only shadows... whispers...”
+
+He frowned, heavier this time, and pressed a much larger coin into my closing hand. “Tell it true. Every cursed word, every scream. There’s more silver if your tongue moves.”
+
+I stared at the coins as if they were live things, twisting in the pallid torchlight. Something tickled the edge of my mind, a warmth behind my eyes, a flutter beneath my ribs, and I felt my hunger, and the terrifying flash of teeth, and claws, and the smell of blood on stone.
+
+“And if I do not?” I croaked, voice trembling, barely my own, as my eyes flickered back and forth between the meal he clutched and his eyes.
+
+The man leaned close, and I swear I could smell the fear in him before I smelled my own. “Then you’ll wish you had. Every coin in Mordheim won’t save you from what comes for liars and cowards.”
+
+A laugh caught in my throat as if not my own. It was dry and cracked and tasted of smoke. Something whispered, low and sweet, from the back of my skull.
+Feed. Remember.
+
+I shivered. I grabbed at the coins and tossed meat with my long unkempt nails. And I spoke.
+
+It began beneath a moon swollen and sickly with green fire. The ruins of Mordheim glimmered under its jaundiced light, every cracked wall and toppled spire reflecting the sickness of the night. I had taken shelter beneath the broken arch of a chapel, thinking to hide among the ashes. But as the city never sleeps, and its heart beats in wyrdstone, that night it pulsed like a fever.
+
+From the east came a sound — first laughter, then screaming, then a sound that lies between the two. They spilled into the square like a wound bursting open, a countless tide of small, grinning bodies that leapt and spun, chanted and cursed, and caracoled on. They were singing. I remember that most of all. The little monsters sang as they killed.
+
+Squigs bounded over toppled benches, fanatics flailed like broken dolls, ogres crushed stone and bone alike, while the air was alive with the hiss of blackpowder and metal striking metal. At their center, the spider-rider came. A monstrous thing of legs and eyes, wielding pistols that spat fire in twin bursts. Behind him, towers bristled with crossbows; little green marksmen perched high, laughing as they loosed bolts upon the ruins. Snotlings scurried, fanatics whirled, and a black orc among them swung a club heavy enough to split skulls.
+
+Feed. Remember.
+
+The first from the North I took for beggars, as I once was: pale, filthy, crawling. But their eyes shone with the same green fire that lit the sky, and when they moved you could hear their nails clawing at the stone. Jockeying and snarling, a pack of hungry flesh they arrived. Snarling and jeering from either side as they sized each other up.
+
+Then came the silence.
+I felt him before I saw him — The air itself seemed to fold inward, stifling. The laughter thinned to a whimper. Even the spider paused. Out from the north, over the rooftops, came wings — not bird’s wings, no. They did not flap but flow, like shadows caught in moonlight. A movement across the rooftops, a presence that folded the light into darkness. The vampire leapt, flying with limbs ablur, hair and cloak trailing in the air like smoke. Beneath him, the ghouls followed, pale and slavering, clawed or wielding cleavers and halberds, some grotesque in their bulk, others wild with frenzy. Fell bats circled, witches and warlocks volleyed magic that tore at stone and soul alike.
+
+The goblins met them with shrieks and war-drums, spilling into the square in a sea of teeth and blades. Their drug-induced madness was a storm. Yet the undead did not turn or break. They advanced into position in strings and spurts, slinking forwards, ghouls clutching their crude or grotesque weapons, the air behind them thick with sorcery. Fire and shadow struck across the ruins finding flesh and bone. Bolts replied, lacing through the square penetrating flesh and meat.
+
+Feed. Remember.
+
+They clashed and the square became a symphony of ruin. Goblins charged in a frenzy, shrieking; squigs lunged at ghouls chomping comically large sized chunks of flesh from them, spinning and snapping; fanatics flailed through the smoke, crushing faces and caving in chests; ogres smashed limbs and skulls into oozing piles of bone and flesh pulp.
+
+The rusty scent of blood filled the air, stoking lust and hunger. The pack countered forward and we attacked. Claws and fangs assaulted the wall of green flesh, tearing and rending any-and-all exposed skin. Large twisted and rusted blades slashed and cleaved through armour and bone alike. They ripped out throats, gouged eyes clean, and blood splattered, but it was not enough. The pulsing violence of the throng seemed to falter.
+
+Then, the flank — a place of ruin where the squig boss had hidden — became a theatre of terror. The vampire fell upon it like a storm of teeth and shadow. Countless squigs, a massive ogre, and even an iron-clad black orc fell, shredded beneath his frenzied onslaught into a chorus of arterial bleeding, spasming sanguine fluid into the night amongst the twitching remnants of their butchered forms.
+
+Through it all I crouched behind a saint’s broken altar, eyes transfixed, but clutching my ears. He made not a sound as he carved death through the green tide of bodies, yet I could hear him. The viciousness of his rage spoke volumes, and somehow I felt that his eyes were watching me through it all.
+
+I gnawed anxiously on the end of a bone, crunching the cartilage between my teeth.
+Feed. Remember.
+
+The spider rider, spurred by fury, dashed up the centre to fall upon the stronghold in which the remaining ghouls and mages staged. A brave cavalcade of gobish heroism followed, devastating the bastion. Ichorous blades, muscle-bound maw, and spinning fury crashing through the throng of remaining beasts.
+
+Spurned not to shock or fear by the annihilation of his pack, but to rage, the vampire erupted into the square like a living furnace. Goblins were tossed aside, shredded, rent in the swirl of his frenzy. Every moment was a spectacle of violence. Yet still they fought. I could not look away. The moon watched too.
+
+The goblins poured forward again, fanatics whirling chains, beasts shrieking, an ogre bellowing as it charged. I thought they might win, that madness could drown even death. But death does not drown. The vampire turned upon them, drenched in blood and shadow, eyes burning. He tore through them as though they were paper. Neither man nor beast could stand before him. One by one they fell. And when he fed — no, I cannot—
+
+I fell silent a moment to catch my breath—as if the air had grown tight like my chest—just as silence had again descended upon the battle. I cracked the bone between my teeth.
+Feed. Remember.
+
+The square lay in ruin. Smoke and ash rose under the jaundiced moon. The goblin leader, seeing his army breaking against the ferocity of the vampire, looked upon that thing he had thought to bring mortal peace, and something within him broke. I saw it in his eyes, the realization that courage is a lie. He slowly backed away, turned his mount with gaze locked upon his terror, and then fled. And those who could, fled with him, leaving the rest to the silence.
+
+I glanced up at the man’s hand holding the last morsel of juicy meat and flesh.
+Feed. Remember.
+
+He stood alone, towering, a shadow crowned in firelight, eyes catching mine through the darkness. Recognition passed between us, his voice echoing in my mind. The words pressed into my skull like the touch of cold iron:
+Feed. Remember.
+
+I tried not to.
+I fled then, crawling through the filth, through fissures and broken streets, away from the ruin. Days or nights passed — here they are the same — yet still I hear it: the commanding press in my skull:
+Feed. Remember.
+
+And now I speak to you. Do you not smell it? The wafting thick sweetness? Do you not hear it? The silence...
+
+A shadow flickered across the ground between us, and the man flinched, but I was already laughing. The hunger was back—not memory now, but need—and I could smell the blood behind his fear.
+Feed. Remember.</pre>
+</div>
+<script>
+    const vampire = document.getElementById('vampire');
+    const eyes = document.getElementById('eyes');
+
+    window.addEventListener('scroll', () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.body.scrollHeight - window.innerHeight;
+        const scrollPercent = scrollTop / docHeight;
+
+        // Vampire fade-in from 50% to 100%
+        if (scrollPercent > 0.5) {
+            vampire.style.opacity = Math.min((scrollPercent - 0.5) * 2, 1);
+        } else {
+            vampire.style.opacity = 0;
+        }
+
+        // Eyes appear only in last 10%
+        if (scrollPercent > 0.9) {
+            eyes.style.opacity = Math.min((scrollPercent - 0.9) * 10, 1);
+        } else {
+            eyes.style.opacity = 0;
+        }
+    });
+</script>
+</body>
+</html>
